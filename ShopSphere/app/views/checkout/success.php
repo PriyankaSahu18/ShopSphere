@@ -1,0 +1,1 @@
+<?php $pageTitle='Order placed'; require dirname(__DIR__).'/layout/header.php'; ?><section class="form-card"><h1>Thank you!</h1><p>Your order <strong>#<?= (int)$orderId ?></strong> has been placed successfully.</p><a class="btn" href="<?= url('account/orders') ?>">View my orders</a></section><?php require dirname(__DIR__).'/layout/footer.php'; ?>

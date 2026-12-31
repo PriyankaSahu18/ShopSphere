@@ -1,0 +1,1 @@
+</main><footer>© <?= date('Y') ?> ShopSphere. Demo e-commerce project.</footer><script src="<?= url('public/assets/js/script.js') ?>"></script></body></html>

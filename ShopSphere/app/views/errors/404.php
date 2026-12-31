@@ -1,0 +1,1 @@
+<?php $pageTitle='Page not found'; require dirname(__DIR__).'/layout/header.php'; ?><h1>404 — Page not found</h1><a href="<?= url() ?>">Return home</a><?php require dirname(__DIR__).'/layout/footer.php'; ?>

@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?= e($pageTitle ?? 'ShopSphere') ?></title><link rel="stylesheet" href="<?= url('public/assets/css/style.css') ?>"></head><body>
+<header class="site-header"><a class="brand" href="<?= url() ?>">ShopSphere</a><nav><a href="<?= url() ?>">Home</a><a href="<?= url('cart') ?>">Cart (<?= array_sum($_SESSION['cart'] ?? []) ?>)</a>
+<?php if (is_logged_in()): ?><a href="<?= url('account/orders') ?>">My Orders</a><?php if (is_admin()): ?><a href="<?= url('admin') ?>">Admin</a><?php endif; ?><span>Hello, <?= e($_SESSION['user']['name']) ?></span><a href="<?= url('logout') ?>">Logout</a><?php else: ?><a href="<?= url('login') ?>">Login</a><a href="<?= url('register') ?>">Register</a><?php endif; ?></nav></header><main class="container">
+<?php foreach (['success','error'] as $type): if ($msg=flash($type)): ?><div class="alert <?= e($type) ?>"><?= e($msg) ?></div><?php endif; endforeach; ?>
